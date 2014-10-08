@@ -1,6 +1,6 @@
 Welcome to the Optimo wiki!
 
-Build the Optimo project in Visual Studio and import the Optimo Library to Dynamo 0.7.2. 
+Build the Optimo project (not the Optimo solution) in Visual Studio and import the Optimo Library to Dynamo 0.7.2. If you do not have access to visual Studio, you can download the dll file [here](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo.dll).
 
 Setting up the Dynamo code below: 
 The NSGA_II.InitialSolutionList node creates a list of numbers(initial population) within the range specified and with the number of deifined variables . The number of variables can be changed by adding or removing an index to the List.Create node (both for upper and lower limits, they must have the same number of indexes). 
