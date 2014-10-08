@@ -9,7 +9,9 @@ The output of the NSGA_II.InitialSolutionList node is a list of lists (lists of 
 Any population can be taken from the initial list of populations and can be used as an input to the fitness functions. For instance, in the image below, the first and only variable list is being used to drive two fitness functions: x^2 and (x-2)^2. These functions form the SCH optimization problem, which is being used as an example.
 You can replace the SCH functions (Schaffer function N.1 http://en.wikipedia.org/wiki/Test_functions_for_optimization) in the main graph and NSGA-II function to create your own optimization problem. 
 Objective functions can be added and removed, but the numObjectives input has to match the number of objective functions. 
-After the objective functions are calculated, they overwrite the zeroes that were created in the initial population node. This happens in the NSGA_II.AssignFitnessFuncResults.
+After the objective functions are calculated, they overwrite the zeroes that were created in the initial population node. This happens in the NSGA_II-AssignFitnessFuncResults.
+
+**The description will be completed soon and video tutorial will be added.**
 
 ![Muli-objective Optimization-SCH Problem](https://dl.dropboxusercontent.com/u/25537565/Github/NSGA-II-SCH%20Problem.PNG)
 
