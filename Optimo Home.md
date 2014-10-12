@@ -1,5 +1,10 @@
  * Getting Started
+   * Get Optimo
+   * How Does Optimo Work
+
  * Optimo Samples
+
+ * Create Your Own Optimo Solution
 
 Build the Optimo project (not the Optimo solution) in Visual Studio and import the Optimo Library to Dynamo 0.7.2. If you do not have access to visual Studio, you can download the dll file [here](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo.dll).
 
