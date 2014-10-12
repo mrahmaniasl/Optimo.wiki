@@ -1,6 +1,4 @@
-# Get Optimo #
-
-1 - Download Optimo .dll file Here.
+1 - Download Optimo .dll file [Here](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo.dll).
 
 2 - Once you download the package, the .dll files might be blocked. In order to enable the dlls, please right click on each file and click Properties. Under “General” tab, on the bottom check if there is Security item appears, then Click Unblock button to enable the dlls.
 
