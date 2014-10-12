@@ -1,5 +1,5 @@
  * Getting Started
-   * Get Optimo
+   * Get and Setup Optimo
    * How Does Optimo Work
 
  * Optimo Samples
