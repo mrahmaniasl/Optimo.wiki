@@ -4,4 +4,5 @@
 ![](https://dl.dropboxusercontent.com/u/25537565/Github/2014-10-12%2018_36_18-Optimo.dll%20Properties.png)
 
 
-3 - Open Dynamo 0.7.2 or a newer version, go to “Libraries” tab and click “Import Library…” and select the “Optimo.dll” from the folder that you have saved the .dll file.
+3. Open Dynamo 0.7.2 or a newer version, go to “Libraries” tab and click “Import Library…” and select the “Optimo.dll” from the folder that you have saved the .dll file.
+![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo%20Nodes.png)
