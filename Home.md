@@ -1,5 +1,5 @@
  * Getting Started
-   * [https://github.com/mrahmaniasl/Optimo/wiki/Setup-Optimo](Setup Optimo)
+   * [Setup Optimo](https://github.com/mrahmaniasl/Optimo/wiki/Setup-Optimo)
    * How Does Optimo Work
 
  * Optimo Samples
