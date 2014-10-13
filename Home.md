@@ -1,7 +1,7 @@
  * Getting Started
    * [Setup Optimo](https://github.com/mrahmaniasl/Optimo/wiki/Setup-Optimo)
    * How Does Optimo Work
-   * Setup Dynamo Code for Optimo
+   * [Setup Dynamo Code for Optimo](https://github.com/mrahmaniasl/Optimo/wiki/Setup-Dynamo-Code-for-Optimo)
 
  * Optimo Samples
 
