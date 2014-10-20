@@ -11,6 +11,13 @@ After the objective functions are calculated, they overwrite the zeroes that wer
 
 ![Muli-objective Optimization-SCH Problem](https://dl.dropboxusercontent.com/u/25537565/Github/NSGA-II-SCH%20Problem.PNG)
 
+The Dynamo code below is contained inside of the NSGA_II Function custom node. The function of this node is to run the NSGA II algorithm recursively to generate the specified number of generations. The first input to this custom node, "init" is a list containing two elements. 
+The first element in the list is (a counter)... 
+The second element in the list is the population from the previous generation. This gets fed into the NSGA_II.GenerationAlgorithm as an input along with the lowerLimits and upperLimits (which serve the same purpose as in the main Dynamo file). The Generation Algorithm creates a new population based on the previous generation. 
+This new generation is then tested with the same fitness functions as the main Dynamo file (x^2 and (x-2)^2), and the fitness function results override the objectives in this new generation. 
+The NSGA_II.Sorting node takes the previous generation as well as the current generation, and re-arranges them in order based on their fitness (best results first).
+The result gets added to a list which contains all of the previous generations' data. The data from all of the generations will be exported to a file when the algorithm finishes running.
+
 ![NSGA-II-SCH Function](https://dl.dropboxusercontent.com/u/25537565/Github/NSGA-II-Function.PNG)
 
 ![NSGA-II-Loop](https://dl.dropboxusercontent.com/u/25537565/Github/NSGA-II-Loop.PNG)
