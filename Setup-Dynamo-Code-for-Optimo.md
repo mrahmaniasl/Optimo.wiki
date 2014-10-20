@@ -20,4 +20,6 @@ The result gets added to a list which contains all of the previous generations' 
 
 ![NSGA-II-SCH Function](https://dl.dropboxusercontent.com/u/25537565/Github/NSGA-II-Function.PNG)
 
+The Dynamo code below is contained inside of the NSGA_II Loop custom node. 
+
 ![NSGA-II-Loop](https://dl.dropboxusercontent.com/u/25537565/Github/NSGA-II-Loop.PNG)
