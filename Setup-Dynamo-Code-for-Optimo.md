@@ -20,6 +20,6 @@ The result gets added to a list which contains all of the previous generations' 
 
 ![NSGA-II-SCH Function](https://dl.dropboxusercontent.com/u/25537565/Github/NSGA-II-Function.PNG)
 
-The Dynamo code below is contained inside of the NSGA_II Loop custom node. 
+The Dynamo code below is contained inside of the NSGA_II Loop custom node. This node is essentially running the code in the NSGA_II Function node recursively. The amount of times the code runs is dependent on the completionCheck input. The init input gets incremented by one each time the code runs, and once init reaches the same value as completionCheck, the loop ends and the Dynamo code continues. The mutator input is the result from the NSGA_II function (it becomes the input for the recursive call to the NSGA_II Function node).
 
 ![NSGA-II-Loop](https://dl.dropboxusercontent.com/u/25537565/Github/NSGA-II-Loop.PNG)
