@@ -1,8 +1,19 @@
-<B>To Set Up Optimo Version 0.0.7:</b>
+<b>How it works:</b>
+
+<ol> 
+<li>NSGA II<br><ul>Description will be added shortly</ul></li>
+<li>PSO and SMPSO<br><ul>Description will be added shortly</ul></li>
+<li>MOEAD<br><ul>Description will be added shortly</ul></li>
+</ol>
+
+<b>To Set Up Optimo Version 0.0.7:</b>
+
+<u>Setting up the Dynamo code below:</u>
 
 <b>For Older Versions of Optimo:</b>
 
-Setting up the Dynamo code below: 
+<u>Setting up the Dynamo code below:</u> 
+
 The NSGA_II.InitialSolutionList node creates a list of numbers(initial population) within the range specified and with the number of deifined variables . The number of variables can be changed by adding or removing an index to the List.Create node (both for upper and lower limits, they must have the same number of indexes). 
 The population size is simply the number of elements defined in the population node. The objectives are the functions that are going to be optimized. 
 The output of the NSGA_II.InitialSolutionList node is a list of lists (lists of variables and objectives). The objectives are all zero when they come out of InitialSolutionList and will be overwritten when the fitness functions are specified. 
