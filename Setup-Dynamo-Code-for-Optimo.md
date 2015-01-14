@@ -3,15 +3,15 @@
 <ol> 
 <li>NSGA II<br>
 <ul><li>Description will be added shortly</li>
-<li>Use NSGA II for:</li>
+<li>Uses for NSGA II will be added shortly</li>
 </ul></li>
 <li>PSO and SMPSO<br>
 <ul><li>Description will be added shortly</li>
-<li>Use SMPSO for:</li>
+<li>Uses for NSGA II will be added shortly</li>
 </ul></li>
 <li>MOEAD<br>
 <ul><li>Description will be added shortly</li>
-<li>Use MOEAD for:</li>
+<li>Uses for NSGA II will be added shortly</li>
 </ul></li>
 </ol>
 
