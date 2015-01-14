@@ -10,7 +10,7 @@
 <li>Uses for SMPSO will be added shortly</li>
 </ul></li>
 <li>MOEAD<br>
-<ul><li>Description will be added shortly</li>
+<ul><li>MOEAD is an evolutionary multi-objective optimization algorithm based on decomposition. It works in almost the same way as NSGA II. The only difference is that instead of viewing all objectives as one problem, this algorithm splits up objectives and optimizes them individually. Then, all of these solutions are compared together. The best (based on the fitness functions) solutions will be chosen as a jumping off point for the next generation.</li>
 <li>Uses for MOEAD will be added shortly</li>
 </ul></li>
 </ol>
