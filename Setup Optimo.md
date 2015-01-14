@@ -1,6 +1,6 @@
 <b>Optimo Version 0.0.7:</b>
 
-First, make sure that the latest version of [http://dynamobuilds.com/](Dynamo) is installed (Currently version 0.7.5.3566)
+First, make sure that the latest version of [Dynamo](dynamobuilds.com) is installed (Currently version 0.7.5.3566)
 
 <u>To install Optimo version 0.0.7-</u>
  
