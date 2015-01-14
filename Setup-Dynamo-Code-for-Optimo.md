@@ -19,22 +19,22 @@
 
 <u>Setting up the Dynamo code below:</u>
 
-Note: This version of Optimo has been improved to allow the user to set their own fitness functions much more easily. Instead of having to change the fitness function in two different places in Dynamo, now the user can set their fitness function only once as a custom node. Also, the function loop has been changed slightly, although the functionality remains the same.
+Note: This version of Optimo has been improved to allow the user to set their own fitness functions much more easily. Instead of having to change the fitness function in two different places in Dynamo, now the user can set their fitness function only once as a custom node. Also, the function loop has been changed slightly, although the functionality remains the same. Future versions of Optimo will include the SMPSO and MOEAD algorithms.
 
 Overall 
-![](http://i.imgur.com/KeNhUAS.png)
+![Overall Diagram](http://i.imgur.com/KeNhUAS.png)
 
 <!-- Talk about overall code here -->
 
-![](http://i.imgur.com/bnjKuly.png)
+![Fitness Function](http://i.imgur.com/bnjKuly.png)
 
 <!-- Talk about fitness functions here -->
 
-![](http://i.imgur.com/mVG5N32.png)
+![NSGA II Loop](http://i.imgur.com/mVG5N32.png)
 
 <!-- Talk about main loop code here -->
 
-![](http://i.imgur.com/8F9xunn.png)
+![Loop Completion Check](http://i.imgur.com/8F9xunn.png)
 
 <!-- Talk about loop completion check code here -->
 
