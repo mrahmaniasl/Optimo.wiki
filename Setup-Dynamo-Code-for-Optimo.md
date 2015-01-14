@@ -2,11 +2,11 @@
 
 <ol> 
 <li>NSGA II<br>
-<ul><li>Description will be added shortly</li>
+<ul><li>NSGA is a non-domination based genetic algorithm for multi-objective optimization. It works in the following way: An initial population is initialized and sorted. Each individual in the population is sorted based on their fitness (determined by the fitness functions). The parents for the next generation of population are selected by using binary tournament selection. These parents create the next generation with crossover and mutation operators. This continues until a goal is reached or until a set number of generations has been created.</li>
 <li>Uses for NSGA II will be added shortly</li>
 </ul></li>
 <li>PSO and SMPSO<br>
-<ul><li>A PSO (Particle Swarm Optimization) algorithm works similarly to how a flock of birds moves towards a source of food: each bird follows a leader (one who is currently closest to the goal) with a certain velocity based on their distance from the leader. The farther away the bird is from the leader, the faster it will go. If any other bird is closer to the goal, then they become the leader. In the algorithm, the birds are part of the population (particles in this case), and the food source is the target goal (determined by the fitness functions).</li>
+<ul><li>A PSO (Particle Swarm Optimization) algorithm works similarly to how a flock of birds moves towards a source of food: each bird follows a leader (one who is currently closest to the goal) with a certain velocity based on their distance from the leader. The farther away the bird is from the leader, the faster it will go. If any other bird is closer to the goal, then they become the leader. In the algorithm, the birds are part of the population (particles in this case), and the food source is the target goal (determined by the fitness functions). Even though this is not a genetic algorithm, mutation operators are still used to get the population out of a local optimum (if needed).</li>
 <li>Uses for SMPSO will be added shortly</li>
 </ul></li>
 <li>MOEAD<br>
