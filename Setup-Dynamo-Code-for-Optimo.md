@@ -21,19 +21,20 @@
 
 Note: This version of Optimo has been improved to allow the user to set their own fitness functions much more easily. Instead of having to change the fitness function in two different places in Dynamo, now the user can set their fitness function only once as a custom node. Also, the function loop has been changed slightly, although the functionality remains the same.
 
-![](Overall)
+Overall 
+![](http://i.imgur.com/KeNhUAS.png)
 
 <!-- Talk about overall code here -->
 
-![](FitnessFunction)
+![](http://i.imgur.com/bnjKuly.png)
 
 <!-- Talk about fitness functions here -->
 
-![](Function/MainLoop)
+![](http://i.imgur.com/mVG5N32.png)
 
 <!-- Talk about main loop code here -->
 
-![](LoopCompletion)
+![](http://i.imgur.com/8F9xunn.png)
 
 <!-- Talk about loop completion check code here -->
 
