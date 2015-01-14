@@ -1,14 +1,41 @@
 <b>How it works:</b>
 
 <ol> 
-<li>NSGA II<br><ul>Description will be added shortly</ul></li>
-<li>PSO and SMPSO<br><ul>Description will be added shortly</ul></li>
-<li>MOEAD<br><ul>Description will be added shortly</ul></li>
+<li>NSGA II<br>
+<ul><li>Description will be added shortly</li>
+<li>Use NSGA II for:</li>
+</ul></li>
+<li>PSO and SMPSO<br>
+<ul><li>Description will be added shortly</li>
+<li>Use SMPSO for:</li>
+</ul></li>
+<li>MOEAD<br>
+<ul><li>Description will be added shortly</li>
+<li>Use MOEAD for:</li>
+</ul></li>
 </ol>
 
 <b>To Set Up Optimo Version 0.0.7:</b>
 
 <u>Setting up the Dynamo code below:</u>
+
+Note: This version of Optimo has been improved to allow the user to set their own fitness functions much more easily. Instead of having to change the fitness function in two different places in Dynamo, now the user can set their fitness function only once as a custom node. Also, the function loop has been changed slightly, although the functionality remains the same.
+
+![](Overall)
+
+<!-- Talk about overall code here -->
+
+![](FitnessFunction)
+
+<!-- Talk about fitness functions here -->
+
+![](Function/MainLoop)
+
+<!-- Talk about main loop code here -->
+
+![](LoopCompletion)
+
+<!-- Talk about loop completion check code here -->
 
 <b>For Older Versions of Optimo:</b>
 
