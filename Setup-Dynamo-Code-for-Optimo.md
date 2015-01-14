@@ -1,3 +1,7 @@
+<B>To Set Up Optimo Version 0.0.7:</b>
+
+<b>For Older Versions of Optimo:</b>
+
 Setting up the Dynamo code below: 
 The NSGA_II.InitialSolutionList node creates a list of numbers(initial population) within the range specified and with the number of deifined variables . The number of variables can be changed by adding or removing an index to the List.Create node (both for upper and lower limits, they must have the same number of indexes). 
 The population size is simply the number of elements defined in the population node. The objectives are the functions that are going to be optimized. 
