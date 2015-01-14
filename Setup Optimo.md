@@ -14,6 +14,7 @@ To install Optimoversion 0.0.7-
 ![](http://i.imgur.com/xw0ayBm.png)
 5. The Optimo nodes will appear in the left hand toolbar
 ![](http://i.imgur.com/g293Bxt.png)
+
 To open an example-
 
 1. Open Dynamo and open the "Manage Packages..." window
