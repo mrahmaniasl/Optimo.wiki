@@ -2,7 +2,7 @@
 
 First, make sure that the latest version of Dynamo is installed (Currently version 0.7.5.3566)
 
-To install Optimoversion 0.0.7-
+<u>To install Optimo version 0.0.7-</u>
  
 1. Open Dynamo and open the "Search for a Package..." window.
 ![](http://i.imgur.com/sdtZCyz.png)
@@ -15,7 +15,7 @@ To install Optimoversion 0.0.7-
 5. The Optimo nodes will appear in the left hand toolbar
 ![](http://i.imgur.com/g293Bxt.png)
 
-To open an example-
+<u>To open an example-</u>
 
 1. Open Dynamo and open the "Manage Packages..." window
 ![](http://i.imgur.com/4rPXzu1.png)
@@ -27,6 +27,7 @@ To open an example-
 ![](http://i.imgur.com/rinx0FY.png)
 5. The result should look like this (SCH Example)- 
 ![](http://i.imgur.com/ZAVmV9L.png)
+
 <b>For Older Versions of Optimo:</b>
 
 1. Download Optimo .dll file [Here](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo.dll).
