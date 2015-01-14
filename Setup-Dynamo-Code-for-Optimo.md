@@ -6,12 +6,12 @@
 <li>Uses for NSGA II will be added shortly</li>
 </ul></li>
 <li>PSO and SMPSO<br>
-<ul><li>Description will be added shortly</li>
-<li>Uses for NSGA II will be added shortly</li>
+<ul><li>A PSO (Particle Swarm Optimization) algorithm works similarly to how a flock of birds moves towards a source of food: each bird follows a leader (one who is currently closest to the goal) with a certain velocity based on their distance from the leader. The farther away the bird is from the leader, the faster it will go. If any other bird is closer to the goal, then they become the leader. In the algorithm, the birds are part of the population (particles in this case), and the food source is the target goal (determined by the fitness functions).</li>
+<li>Uses for SMPSO will be added shortly</li>
 </ul></li>
 <li>MOEAD<br>
 <ul><li>Description will be added shortly</li>
-<li>Uses for NSGA II will be added shortly</li>
+<li>Uses for MOEAD will be added shortly</li>
 </ul></li>
 </ol>
 
