@@ -61,20 +61,26 @@ Problems were compared using this chart of test results (number of iterations ta
 
 ------------------------------------------------------------------------------------------------------------------
 
-The following results are for the UF (unconstrained) set of test problems. The results show how close the algorithm got to the desired PF (lower number is better)
+The following results are for the UF (unconstrained) set of test problems. The results show how close the algorithm got to the desired PF (lower number is better). The expected Pareto fronts and Pareto sets are shown below. 
 
 ![ufResults](http://i.imgur.com/Ec10eK4.png)
 
-UF1-
+UF1- ![uf1](http://i.imgur.com/sFb2dYx.png)
 
-UF2-
+UF2- ![uf2](http://i.imgur.com/hfxGAM6.png)
 
-UF3-
+UF3- ![uf3](http://i.imgur.com/kMjHlsl.png)
 
-UF4-
+UF4- ![uf4](http://i.imgur.com/CK8opHc.png)
 
-UF5-
+UF5- ![uf5](http://i.imgur.com/tKn9g3V.png)
 
-UF6- 
+UF6- ![uf6](http://i.imgur.com/u8D0gc6.png)
 
-UF7- 
+UF7- ![uf7](http://i.imgur.com/5PMPPth.png)
+
+UF8- ![uf8](http://i.imgur.com/TZPKssi.png)
+
+UF9- ![uf9](http://i.imgur.com/enA1cgi.png)
+
+UF10- ![uf10](http://i.imgur.com/8onBJlY.png)
