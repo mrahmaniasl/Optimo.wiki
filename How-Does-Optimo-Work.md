@@ -43,8 +43,6 @@ Problems were compared using this chart of test results (number of iterations ta
 
 <u>ZDT4</u>-Tests for the algorithm's ability to deal with multimodality (tests 21^9 PFs)
 
-<u>ZDT5</u>- Tests for a convex PF but with variables being a binary string
-
 <u>ZDT6</u>- Tests algorithm with a non-uniformly distributed PF where the density of solutions is lowest near the PF and biggest away from the PF
 
 <u>DTLZ1</u>- Tests for a linear PF
