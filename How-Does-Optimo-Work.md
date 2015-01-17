@@ -57,6 +57,6 @@ Problems were compared using this chart of test results (number of iterations ta
 
 <u>DTLZ7</u>- Similar to ZDT3, this tests an algorithm's ability to maintain sub-populations in different PF regions
 
-The following results are for the UF set of problems
+The following results are for the UF (unconstrained) set of test problems
 
 ![ufResults](http://i.imgur.com/Ec10eK4.png)
