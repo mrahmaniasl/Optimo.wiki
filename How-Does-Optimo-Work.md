@@ -30,16 +30,28 @@ Optimo includes four nodes:
 Problems were compared using this chart or test results for the ZDT(Zitzler-Deb-Thiele) and DTLZ(Deb-Thiele-Laumanns-Zitzler) problem families. They are described below.
 
 ZDT1- Tests for a convex Pareto-optimal front(PF)
+
 ZDT2- Tests for opposite of ZDT1 (concave PF)
+
 ZDT3- Tests for discrete PF- PF consists of several noncontinuous convex parts
+
 ZDT4-Tests for the algorithm's ability to deal with multimodality (tests 21^9 PFs)
+
 ZDT5- Tests for a convex PF but with variables being a binary string
+
 ZDT6- Tests algorithm with a non-uniformly distributed PF where the density of solutions is lowest near the PF and biggest away from the PF
 
+
 DTLZ1- Tests for a linear PF
+
 DTLZ2- Tests for a PF with the shape of a quadrant of a sphere
+
 DTLZ3- Tests for the algorithm's ability to converge on a given PF
+
 DTLZ4- Tests for a good distribution of solutions
+
 DTLZ5- Tests for a curved PF
+
 DTLZ6- A more difficult version of DTLZ5
+
 DTLZ7- Similar to ZDT3, this tests an algorithm's ability to maintain sub-populations in different PF regions
