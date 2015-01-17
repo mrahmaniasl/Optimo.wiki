@@ -27,8 +27,7 @@ Optimo includes four nodes:
 </ul></li>
 </ol>
 
-<b>------------------------------------------------------------------------------------------------------------------</b>
-__________________________________________________________________________________________________________________
+------------------------------------------------------------------------------------------------------------------
 
 ![zdt/dtlzResults](http://i.imgur.com/Kr3bJPN.png)
 
@@ -59,6 +58,8 @@ Problems were compared using this chart of test results (number of iterations ta
 <u>DTLZ6</u>- A more difficult version of DTLZ5
 
 <u>DTLZ7</u>- Similar to ZDT3, this tests an algorithm's ability to maintain sub-populations in different PF regions
+
+------------------------------------------------------------------------------------------------------------------
 
 The following results are for the UF (unconstrained) set of test problems
 
