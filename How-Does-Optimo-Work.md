@@ -27,7 +27,7 @@ Optimo includes four nodes:
 </ul></li>
 </ol>
 
-![Results](http://i.imgur.com/Kr3bJPN.png)
+![zdt/dtlzResults](http://i.imgur.com/Kr3bJPN.png)
 
 Problems were compared using this chart of test results (number of iterations taken to reach PF; lower number is better) for the ZDT(Zitzler-Deb-Thiele) and DTLZ(Deb-Thiele-Laumanns-Zitzler) problem families. They are described below.
 
@@ -56,3 +56,7 @@ Problems were compared using this chart of test results (number of iterations ta
 <u>DTLZ6</u>- A more difficult version of DTLZ5
 
 <u>DTLZ7</u>- Similar to ZDT3, this tests an algorithm's ability to maintain sub-populations in different PF regions
+
+The following results are for the UF set of problems
+
+![ufResults](http://i.imgur.com/Ec10eK4.png)
