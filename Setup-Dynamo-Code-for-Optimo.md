@@ -38,6 +38,8 @@ The Loop Completion Check node (pictured below) simply compares the counter from
 
 ![Loop Completion Check](http://i.imgur.com/8F9xunn.png)
 
+------------------------------------------------------------------------------------------------------------------
+
 <b>For Older Versions of Optimo:</b>
 
 <u>Setting up the Dynamo code below:</u> 
