@@ -15,7 +15,7 @@ Optimo includes four nodes:
 <ol> 
 <li>NSGA II<br>
 <ul><li>NSGA is a non-domination based genetic algorithm for multi-objective optimization. It works in the following way: An initial population is initialized and sorted. Each individual in the population is sorted based on their fitness (determined by the fitness functions). The parents for the next generation of population are selected by using binary tournament selection. These parents create the next generation with crossover and mutation operators. This continues until a goal is reached or until a set number of generations has been created.</li>
-<li>Uses for NSGA II will be added shortly</li>
+<li>NSGA II is best used for problems with </li>
 </ul></li>
 <li>PSO and SMPSO<br>
 <ul><li>A PSO (Particle Swarm Optimization) algorithm works similarly to how a flock of birds moves towards a source of food: each bird follows a leader (one who is currently closest to the goal) with a certain velocity based on their distance from the leader. The farther away the bird is from the leader, the faster it will go. If any other bird is closer to the goal, then they become the leader. In the algorithm, the birds are part of the population (particles in this case), and the food source is the target goal (determined by the fitness functions). Even though this is not a genetic algorithm, mutation operators are still used to get the population out of a local optimum (if needed).</li>
@@ -26,3 +26,20 @@ Optimo includes four nodes:
 <li>Uses for MOEAD will be added shortly</li>
 </ul></li>
 </ol>
+
+Problems were compared using this chart or test results for the ZDT(Zitzler-Deb-Thiele) and DTLZ(Deb-Thiele-Laumanns-Zitzler) problem families. They are described below.
+
+ZDT1- Tests for a convex Pareto-optimal front(PF)
+ZDT2- Tests for opposite of ZDT1 (concave PF)
+ZDT3- Tests for discrete PF- PF consists of several noncontinuous convex parts
+ZDT4-Tests for the algorithm's ability to deal with multimodality (tests 21^9 PFs)
+ZDT5- Tests for a convex PF but with variables being a binary string
+ZDT6- Tests algorithm with a non-uniformly distributed PF where the density of solutions is lowest near the PF and biggest away from the PF
+
+DTLZ1- Tests for a linear PF
+DTLZ2- Tests for a PF with the shape of a quadrant of a sphere
+DTLZ3- Tests for the algorithm's ability to converge on a given PF
+DTLZ4- Tests for a good distribution of solutions
+DTLZ5- Tests for a curved PF
+DTLZ6- A more difficult version of DTLZ5
+DTLZ7- Similar to ZDT3, this tests an algorithm's ability to maintain sub-populations in different PF regions
