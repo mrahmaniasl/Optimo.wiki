@@ -27,6 +27,8 @@ Optimo includes four nodes:
 </ul></li>
 </ol>
 
+![Results](http://i.imgur.com/Kr3bJPN.png)
+
 Problems were compared using this chart or test results for the ZDT(Zitzler-Deb-Thiele) and DTLZ(Deb-Thiele-Laumanns-Zitzler) problem families. They are described below.
 
 <u>ZDT1</u>- Tests for a convex Pareto-optimal front(PF)
