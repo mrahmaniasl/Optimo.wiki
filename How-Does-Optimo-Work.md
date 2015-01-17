@@ -64,3 +64,17 @@ Problems were compared using this chart of test results (number of iterations ta
 The following results are for the UF (unconstrained) set of test problems. The results show how close the algorithm got to the desired PF (lower number is better)
 
 ![ufResults](http://i.imgur.com/Ec10eK4.png)
+
+UF1-
+
+UF2-
+
+UF3-
+
+UF4-
+
+UF5-
+
+UF6- 
+
+UF7- 
