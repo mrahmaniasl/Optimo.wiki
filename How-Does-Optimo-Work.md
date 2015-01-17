@@ -27,6 +27,8 @@ Optimo includes four nodes:
 </ul></li>
 </ol>
 
+------------------------------------------------------------------------------------------------------------------
+
 ![zdt/dtlzResults](http://i.imgur.com/Kr3bJPN.png)
 
 Problems were compared using this chart of test results (number of iterations taken to reach PF; lower number is better) for the ZDT(Zitzler-Deb-Thiele) and DTLZ(Deb-Thiele-Laumanns-Zitzler) problem families. They are described below.
