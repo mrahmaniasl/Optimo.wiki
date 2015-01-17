@@ -10,6 +10,8 @@ Optimo includes four nodes:
 
 4. **Sorting**: Uses Pareto Front sorting to sort the solutions.
 
+------------------------------------------------------------------------------------------------------------------
+
 <b>For future versions of optimo:</b>
 
 <ol> 
