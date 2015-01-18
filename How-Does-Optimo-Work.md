@@ -33,7 +33,7 @@ Optimo includes four nodes:
 
 ------------------------------------------------------------------------------------------------------------------
 
-<b>Performance of NSGA II/SMPSO/MOEAD tested using ZDT and DTLZ problem families</b>
+<b>Performance of NSGA II/SMPSO/MOEAD Tested Using ZDT and DTLZ Problem Families</b>
 
 ![zdt/dtlzResults](http://i.imgur.com/Kr3bJPN.png)
 
@@ -65,11 +65,11 @@ Problems were compared using this chart of test results (number of iterations ta
 
 ------------------------------------------------------------------------------------------------------------------
 
-<b>Performance of NSGA II/SMPSO/MOEAD tested using UF problem family</b>
+<b>Performance of NSGA II/SMPSO/MOEAD Tested Using UF Problem Family</b>
 
 ![ufResults](http://i.imgur.com/Ec10eK4.png)
 
-The above results are for the UF (unconstrained) set of test problems. The results show how close the algorithm got to the desired PF (lower number is better). The expected Pareto fronts and Pareto sets are shown below. 
+The above results are for the UF (unconstrained) set of test problems. The results show how close the algorithm got to the desired PF (lower number is better). The expected Pareto fronts and Pareto sets for each problem are shown below. 
 
 UF1- 
 
