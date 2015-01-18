@@ -33,6 +33,8 @@ Optimo includes four nodes:
 
 ------------------------------------------------------------------------------------------------------------------
 
+<b>Performance of NSGA II/SMPSO/MOEAD tested using ZDT and DTLZ problem families</b>
+
 ![zdt/dtlzResults](http://i.imgur.com/Kr3bJPN.png)
 
 Problems were compared using this chart of test results (number of iterations taken to reach PF; lower number is better) for the ZDT(Zitzler-Deb-Thiele) and DTLZ(Deb-Thiele-Laumanns-Zitzler) problem families. They are described below.
@@ -62,6 +64,8 @@ Problems were compared using this chart of test results (number of iterations ta
 <u>DTLZ7</u>- Similar to ZDT3, this tests an algorithm's ability to maintain sub-populations in different PF regions
 
 ------------------------------------------------------------------------------------------------------------------
+
+<b>Performance of NSGA II/SMPSO/MOEAD tested using UF problem family</b>
 
 ![ufResults](http://i.imgur.com/Ec10eK4.png)
 
