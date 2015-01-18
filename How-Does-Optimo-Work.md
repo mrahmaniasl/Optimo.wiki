@@ -63,7 +63,7 @@ All three algorithms were compared using the above chart of test results (number
 
 <u>DTLZ7</u>- Similar to ZDT3, this tests an algorithm's ability to maintain sub-populations in different PF regions
 
-These results may be used as a guide when deciding which algorithm to use in Optimo
+These results may be used as a guide when deciding which algorithm to use in Optimo- based on your problem's expected Pareto front, one algorithm might be better than the other two.
 
 ------------------------------------------------------------------------------------------------------------------
 
@@ -113,4 +113,4 @@ UF10-
 
 ![uf10](http://i.imgur.com/8onBJlY.png)
 
-These results may be used as a guide when deciding which algorithm to use in Optimo
+These results may be used as a guide when deciding which algorithm to use in Optimo- based on your problem's expected Pareto front, one algorithm might be better than the other two.
