@@ -37,7 +37,7 @@ Optimo includes four nodes:
 
 ![zdt/dtlzResults](http://i.imgur.com/Kr3bJPN.png)
 
-All three algorithms were compared using the above chart of test results (number of iterations taken to reach PF; lower number is better) for the ZDT(Zitzler-Deb-Thiele) and DTLZ(Deb-Thiele-Laumanns-Zitzler) problem families. They are described below.
+All three algorithms were compared using the above chart of test results (number of iterations taken to reach PF; lower number is better) for the ZDT(Zitzler-Deb-Thiele) and DTLZ(Deb-Thiele-Laumanns-Zitzler) problem families. They are described below. 
 
 <u>ZDT1</u>- Tests for a convex Pareto-optimal front(PF)
 
@@ -62,6 +62,8 @@ All three algorithms were compared using the above chart of test results (number
 <u>DTLZ6</u>- A more difficult version of DTLZ5
 
 <u>DTLZ7</u>- Similar to ZDT3, this tests an algorithm's ability to maintain sub-populations in different PF regions
+
+These results may be used as a guide when deciding which algorithm to use in Optimo
 
 ------------------------------------------------------------------------------------------------------------------
 
@@ -110,3 +112,5 @@ UF9-
 UF10- 
 
 ![uf10](http://i.imgur.com/8onBJlY.png)
+
+These results may be used as a guide when deciding which algorithm to use in Optimo
