@@ -14,6 +14,8 @@ Optimo includes four nodes:
 
 <b>For future versions of optimo:</b>
 
+<i>Future versions of Optimo will have support for two more optimization algorithms- SMPSO and MOEAD</i>
+
 <ol> 
 <li>NSGA II<br>
 <ul><li>NSGA is a non-domination based genetic algorithm for multi-objective optimization. It works in the following way: An initial population is initialized and sorted. Each individual in the population is sorted based on their fitness (determined by the fitness functions). The parents for the next generation of population are selected by using binary tournament selection. These parents create the next generation with crossover and mutation operators. This continues until a goal is reached or until a set number of generations has been created.</li>
