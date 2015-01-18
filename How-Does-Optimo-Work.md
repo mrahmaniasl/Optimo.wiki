@@ -27,7 +27,7 @@ Optimo includes four nodes:
 </ul></li>
 <li>MOEAD<br>
 <ul><li>MOEAD is an evolutionary multi-objective optimization algorithm based on decomposition. It works in almost the same way as NSGA II. The only difference is that instead of viewing all objectives as one problem, this algorithm splits up objectives and optimizes them individually. Then, all of these solutions are compared together. The best (based on the fitness functions) solutions will be chosen as a jumping off point for the next generation.</li>
-<li>MOEAD did not do better than the other algorithms in any of the tests below, however it was very close to the leader in some cases.</li>
+<li>MOEAD did not do better than the other algorithms in any of the tests below, however it was very close to the leader in some cases. It also outperformed the other two algorithms in some UF test cases.</li>
 </ul></li>
 </ol>
 
