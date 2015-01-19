@@ -2,7 +2,7 @@
 
 First, make sure that the latest version of [Dynamo](http://dynamobuilds.com/) is installed (Currently version 0.7.5.3566)
 
-<u>To install Optimo version 0.0.7-</u>
+<u>To install Optimo version 0.1.1-</u>
  
 1. Open Dynamo and go to the Package tab. Select "Search for a Package..." to open "Online Package Search" window.
 ![](http://i.imgur.com/QQ3CI1q.png)
