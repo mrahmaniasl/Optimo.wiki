@@ -1,4 +1,4 @@
-Optimo is an integrated system that is developed for enabling designers to optimize problems with multiple objectives in [Dynamo](http://dynamobim.org/). Optimo uses an evolutionary Multi-objective Optmization (MOO) algorithm ([Non-dominated Sorting Genetic Algorithm-II or NSGA-II](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=996017&tag=1)) to create a package of nodes in Dynamo that can help designers optimize multiple conflicting objectives and approach to a set of optimal solutions. 
+Optimo is an integrated system that is developed for enabling designers to optimize building performance problems with multiple objectives in [Dynamo](http://dynamobim.org/). Optimo uses an evolutionary Multi-objective Optmization (MOO) algorithm ([Non-dominated Sorting Genetic Algorithm-II or NSGA-II](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=996017&tag=1)) to create a package of nodes in Dynamo that can help designers optimize multiple conflicting objectives and approach to a set of optimal solutions. 
 
 Optimo includes four nodes:
 
