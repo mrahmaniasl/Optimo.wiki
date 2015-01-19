@@ -12,8 +12,12 @@ The output of the “NSGA_II.InitialSolutionList” node is a list of lists of v
 
 ![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/User%20Inputs.png)
  
-In the point on surface fitness function custom node, the two lists of variables created by InitialSolutionList are used as X and Y values to create a range of points on the XY plane. Then they are projected to the surface by shooting rays toward the surface. The Z values of the intersection points are gathered as the result of the fitness function. 
+In the point on surface fitness function custom node, the two lists of variables created by InitialSolutionList are used as X and Y values to create a range of points on the XY plane. 
 
 ![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/Fitness%20Function.png)
+
+Then they are projected to the surface by shooting rays toward the surface. The Z values of the intersection points are gathered as the result of the fitness function.
+
+![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/output.gif)
 
 The “NSGA-II.AssignFitnessFunction” node assigns the fitness function values to the population list.
