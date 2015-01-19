@@ -8,4 +8,6 @@ The Dynamo graph for the SCH test function is provided in the image below. As yo
 
 ![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/SCH/Dynamo%20Graph.png)
 
-The “NSGA-II Function” custom package is changed accordingly to match the main Dynamo graph for the SCH example. You can see the graph of this custom package below. 
+The “NSGA-II Function” custom package is similar for all Optimo examples. You can see the graph of this custom package below. 
+
+![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/Fitness%20Function.png)
