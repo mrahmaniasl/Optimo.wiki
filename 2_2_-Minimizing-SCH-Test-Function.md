@@ -10,4 +10,8 @@ The Dynamo graph for the SCH test function is provided in the image below. As yo
 
 The “NSGA-II Function” custom package is similar for all Optimo examples. You can see the graph of this custom package below. 
 
-![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/Fitness%20Function.png)
+![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/NSGA%20Function.png)
+
+As mentioned before, there are multiple optimal solutions (Pareto Optimal solutions) for contrasting objective functions. The image below shows a set of best solutions for the SCH test.
+
+![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/SCH/Pareto%20Front%20SCH.png)
