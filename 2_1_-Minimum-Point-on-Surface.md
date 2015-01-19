@@ -32,4 +32,4 @@ The “LoopWhile” node is essentially running in the “NSGA_II Function” no
 
 ![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/Loop.png)
 
-
+The results from optimization process are shows as point on the face of the selected surface. The final results are exported to a csv file as well.
