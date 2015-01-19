@@ -1,4 +1,4 @@
-<b>Optimo Version 0.0.7:</b>
+<b>Optimo Version 0.1.1:</b>
 
 First, make sure that the latest version of [Dynamo](http://dynamobuilds.com/) is installed (Currently version 0.7.5.3566)
 
