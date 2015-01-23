@@ -8,6 +8,8 @@ The object below is the object that will be optimized in Revit.
 
 To open and use this example, first open Revit 2015. Then, open the <i>Optimization Example-03-BBox.rfa</i> Revit family file, found in the <i>extras</i> folder in the Dynamo folder (the way to get to that folder is shown in setup tutorial). After that is open, click on the <i>Add-Ins</i> tab in Revit, and click on <i>Dynamo 0.7</i>. When Dynamo opens, navigate to that same <i>extras</i> folder and open the <i>Optimization Example-03-BBox.dyn</i> file in Dynamo. Then, in the <i>Select Model Element</i> node, click on <i>Change</i>, navigate to the Revit window, and click on the object in Revit.
 
+<b>Video description will be added shortly</b>
+
 The user can modify population number, lower and upper limits of optimization variables, and the number of objectives (in this example, only one objective is present).
 
 ![BBox_Full](http://i.imgur.com/3papLbg.png)
