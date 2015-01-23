@@ -19,7 +19,7 @@ The “NSGA-II.InitialSolutionList” node creates a list of random numbers (the
 ![BBox_Initial](http://i.imgur.com/GVTzwP6.png)
  
 <!--In the Bounding Box fitness function custom node,-->
-The purpose of the bounding box fitness function is simply to find the volume of the current bounding box. The fitness function takes in the object and the x, y, and z rotation values. Based on those values, the fitness function rotates the object and finds the volume of the resulting bounding box. This volume is the parameter that needs to be optimized (ideally, the bounding box would have a zero volume) 
+The purpose of the bounding box fitness function is simply to rotate the object by the provided angles in the list and find the volume of the bounding box. The fitness function takes in the element and the the result of the InitialSolutionList node. Based on the the values of the indices 0,1, and 2 of the list of variables, the fitness function rotates the object along X, Y, and Z axis respectively and finds the volume of the resulting bounding box. The goal is to minimize this volume. 
 
 ![BBox_FF](http://i.imgur.com/nSWxhPQ.png)
 
