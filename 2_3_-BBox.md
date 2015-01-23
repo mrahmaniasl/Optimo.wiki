@@ -37,6 +37,18 @@ The “LoopWhile” node is essentially running in the “NSGA_II Function” no
 
 ![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/Loop.png)
 
-The results of the Bounding Box example will be added shortly
+The bottom part of the Dynamo graph simply takes the volume of both the original bounding box and the final optimized bounding box and displays them. 
 
 ![BBox_Results](http://i.imgur.com/bzrH71P.png)
+
+The code below takes the original (unchanged) object's rotation and displays it in Dynamo. The Solid.Volume node shows the volume of the bounding box for the original object.
+
+<!--Pic of top part(original)-->
+
+The code below takes the final (optimized) x, y, and z rotation values, applies them to the original object, and displays the rotated object in Dynamo. The Solid.Volume node shows the volume of the bounding box for the final rotated (optimized) object.
+
+<!--Pic of bottom part(optimized)-->
+
+The result of running the Bounding Box example 50 times is shown below.
+
+<!--Pic of result-->
