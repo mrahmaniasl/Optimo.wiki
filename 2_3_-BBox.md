@@ -1,6 +1,6 @@
 Optimization Example-03-BBox
 
-This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find the smallest bounding box for any arbitrary object. The parametric variables are the x, y, and z rotations of the object being bound. The object will be rotated until the optimum rotation is reached- when the area of the bounding box for that rotation of that object is as small as possible.
+This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find the smallest bounding box for any arbitrary object. The parametric variables are the x, y, and z rotations of the object being bound. The object will be rotated until the optimum rotation is reached- when the volume of the bounding box for that rotation of that object is as small as possible.
 
 The object below is the object that will be optimized in Revit. 
 
@@ -19,7 +19,7 @@ The output of the “NSGA_II.InitialSolutionList” node is a list of lists of v
 ![BBox_Initial](http://i.imgur.com/GVTzwP6.png)
  
 <!--In the Bounding Box fitness function custom node,-->
-<b>Description of fitness function will be added soon<b>
+The purpose of the bounding box fitness function is simply to find the volume of the current bounding box. The fitness function takes in the object and the x, y, and z rotation values. Based on those values, the fitness function rotates the object and finds the volume of the resulting bounding box. This volume is the parameter that needs to be optimized (ideally, the bounding box would have a zero volume) 
 
 ![BBox_FF](http://i.imgur.com/nSWxhPQ.png)
 
