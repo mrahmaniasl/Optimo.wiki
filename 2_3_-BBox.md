@@ -2,7 +2,11 @@ Optimization Example-03-BBox
 
 This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find the smallest bounding box for any arbitrary object. The parametric variables are the x, y, and z rotations of the object being bound. The object will be rotated until the optimum rotation is reached- when the area of the bounding box for that rotation of that object is as small as possible.
 
-<!-- Add picture of BBox working here -->
+The object below is the object that will be optimized in Revit. 
+
+![BBox_RevitObject](http://i.imgur.com/fYyYZiJ.png)
+
+To open and use this example, first open Revit 2015. Then, open the <i>Optimization Example-03-BBox.rfa</i> Revit family file, found in the <i>extras</i> folder in the Dynamo folder (the way to get to that folder is shown in setup tutorial). After that is open, click on the <i>Add-Ins</i> tab in Revit, and click on <i>Dynamo 0.7</i>. When Dynamo opens, navigate to that same <i>extras</i> folder and open the <i>Optimization Example-03-BBox.dyn</i> file in Dynamo. Then, in the <i>Select Model Element</i> node, click on <i>Change</i>, navigate to the Revit window, and click on the object in Revit.
 
 The user can modify population number, lower and upper limits of optimization variables, and the number of objectives (in this example, only one objective is present).
 
