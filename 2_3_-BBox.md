@@ -1,6 +1,6 @@
 Optimization Example-03-BBox
 
-This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find the smallest bounding box for any arbitrary object. The parametric variables are the x, y, and z rotations of the box.
+This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find the smallest bounding box for any arbitrary object. The parametric variables are the x, y, and z rotations of the object being bound. The object will be rotated until the optimum rotation is reached- when the area of the bounding box for that rotation of that object is as small as possible.
 
 <!-- Add picture of BBox working here -->
 
@@ -14,7 +14,7 @@ The output of the “NSGA_II.InitialSolutionList” node is a list of lists of v
 
 ![BBox_Initial](http://i.imgur.com/GVTzwP6.png)
  
- In the Bounding Box fitness function custom node,
+<!--In the Bounding Box fitness function custom node,-->
 <b>Description of fitness function will be added soon<b>
 
 ![BBox_FF](http://i.imgur.com/nSWxhPQ.png)
@@ -31,4 +31,6 @@ The “LoopWhile” node is essentially running in the “NSGA_II Function” no
 
 ![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/Loop.png)
 
-<!-- Talk about results of BBox Example -->
+The results of the Bounding Box example will be added shortly
+
+![BBox_Results](http://i.imgur.com/bzrH71P.png)
