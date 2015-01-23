@@ -1,6 +1,6 @@
 Optimization Example-03-BBox
 
-This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find the smallest bounding box for any arbitrary object. The parametric variables are the x, y, and z rotations of the object being bound. The object will be rotated until the optimum rotation is reached- when the volume of the bounding box for that rotation of that object is as small as possible.
+This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find the smallest bounding box for any arbitrary object. The parametric variables are the x, y, and z rotations of the object being bound. In the optimization process, the object will be rotated until the optimum rotation is reached- when the volume of the bounding box for that rotation of that object is as small as possible.
 
 The object below is the object that will be optimized in Revit. 
 
