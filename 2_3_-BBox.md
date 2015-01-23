@@ -14,7 +14,7 @@ The user can modify population number, lower and upper limits of optimization va
 
 ![BBox_Full](http://i.imgur.com/3papLbg.png)
 
-The “NSGA-II.InitialSolutionList” node creates a list of random numbers (the size of which is the population size) for each variable (initial population list) within the specified range. In this example we have 3 variables which are changing between -180 to 180 to create angle change to X, Y, and Z axis of the object in degree. The population list includes a placeholder for fitness function results which will be assigned when the fitness function results are evaluated. The fitness function in this example is the volume of the bounding box. The output of the “NSGA_II.InitialSolutionList” node is a list of lists of 3 variables and one objective. 
+The “NSGA-II.InitialSolutionList” node creates a list of random numbers (the size of which is the population size) for each variable (initial population list) within the specified range. In this example we have 3 variables which are changing between -180 to 180 to create angle change to X, Y, and Z axis of the object in degree. The population list includes a placeholder for fitness function results which will be assigned when the fitness function results are evaluated. The fitness function in this example is the volume of the bounding box. The output of the “Function.Apply” node is a list of lists of 3 variables and a list of fitness function that is calculated by applying the BBox fitness function to the list of variables. 
 
 ![BBox_Initial](http://i.imgur.com/GVTzwP6.png)
  
