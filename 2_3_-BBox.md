@@ -6,7 +6,7 @@ The conceptual mass family below is the object that will be optimized in this ex
 
 ![BBox_RevitObject](http://i.imgur.com/fYyYZiJ.png)
 
-To open and use this example, first open Revit 2015. Then, open the <i>Optimization Example-03-BBox.rfa</i> Revit family file, found in the <i>extras</i> folder in the Dynamo folder (the way to get to that folder is shown in setup tutorial). After that is open, click on the <i>Add-Ins</i> tab in Revit, and click on <i>Dynamo 0.7</i>. When Dynamo opens, navigate to that same <i>extras</i> folder and open the <i>Optimization Example-03-BBox.dyn</i> file in Dynamo. Then, in the <i>Select Model Element</i> node, click on <i>Change</i>, navigate to the Revit window, and click on the object in Revit.
+To open and use this example, first open Revit 2015. Then, open the <i>Optimization Example-03-BBox.rfa</i> Revit family file, found in the <i>extras</i> folder in the Dynamo Packages folder (the way to get to that folder is shown in [Setup Tutorial](https://github.com/BPOpt/Optimo/wiki/1_1_-Setup-Optimo)). After that is open, click on the <i>Add-Ins</i> tab in Revit, and click on <i>Dynamo 0.7</i>. When Dynamo opens, navigate to that same <i>extras</i> folder and open the <i>Optimization Example-03-BBox.dyn</i> file in Dynamo. Then, in the <i>Select Model Element</i> node, click on <i>Change</i>, navigate to the Revit window, and click on the object in Revit.
 
 <b>Video description will be added shortly</b>
 
