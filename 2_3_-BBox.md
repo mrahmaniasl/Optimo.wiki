@@ -6,16 +6,18 @@ This example shows the process of setting up Optimo for single objective optimiz
 
 The user can modify population number, lower and upper limits of optimization variables, and the number of objectives (in this example, only one objective is present).
 
-<!-- Add picture of BBox graph in Dynamo -->
+![BBox_Full](http://i.imgur.com/3papLbg.png)
 
 The “NSGA-II.InitialSolutionList” node creates a list of random numbers (the size of which is the population size) for each variable (initial population list) within the specified range. The population list includes a placeholder for fitness function results which will be assigned when the fitness function results are evaluated. The number of variables can be changed by adding or removing an index to the Lower Limits and Upper Limits Lists node (both upper and lower limits must have the same number of indices). 
 
 The output of the “NSGA_II.InitialSolutionList” node is a list of lists of variables and objectives. Optimo is designed in a way that the user can modify the fitness functions without needing to change to the whole process or to write any script. A list of variables can be taken from the initial list of populations and can be used as an input to the defined fitness functions. Objective functions can be added and removed, but the “number of objectives” input must match the number of objective functions. In the latest version of Optimo the list of fitness values are calculated by applying fitness function to initial population list using "Function.Apply" node.
 
-<!-- Add picture of initial nodes here -->
+![BBox_Initial](http://i.imgur.com/GVTzwP6.png)
  
-<!-- In the point on surface fitness function custom node, -->
+ In the Bounding Box fitness function custom node,
 <b>Description of fitness function will be added soon<b>
+
+![BBox_FF](http://i.imgur.com/nSWxhPQ.png)
 
 The “NSGA-II.AssignFitnessFunction” node assigns the fitness function values to the population list.
 
