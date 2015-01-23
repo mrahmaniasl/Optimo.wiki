@@ -14,9 +14,7 @@ The user can modify population number, lower and upper limits of optimization va
 
 ![BBox_Full](http://i.imgur.com/3papLbg.png)
 
-The “NSGA-II.InitialSolutionList” node creates a list of random numbers (the size of which is the population size) for each variable (initial population list) within the specified range. In this example we have 3 variables which are changing between -180 to 180 to create angle change to X, Y, and Z axis of the object in degree. The population list includes a placeholder for fitness function results which will be assigned when the fitness function results are evaluated. The fitness function in this example is the volume of the bounding box. 
-
-The output of the “NSGA_II.InitialSolutionList” node is a list of lists of variables and objectives. Optimo is designed in a way that the user can modify the fitness functions without needing to change to the whole process or to write any script. A list of variables can be taken from the initial list of populations and can be used as an input to the defined fitness functions. Objective functions can be added and removed, but the “number of objectives” input must match the number of objective functions. In the latest version of Optimo the list of fitness values are calculated by applying fitness function to initial population list using "Function.Apply" node.
+The “NSGA-II.InitialSolutionList” node creates a list of random numbers (the size of which is the population size) for each variable (initial population list) within the specified range. In this example we have 3 variables which are changing between -180 to 180 to create angle change to X, Y, and Z axis of the object in degree. The population list includes a placeholder for fitness function results which will be assigned when the fitness function results are evaluated. The fitness function in this example is the volume of the bounding box. The output of the “NSGA_II.InitialSolutionList” node is a list of lists of 3 variables and one objective. 
 
 ![BBox_Initial](http://i.imgur.com/GVTzwP6.png)
  
