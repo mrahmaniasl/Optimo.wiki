@@ -1,4 +1,4 @@
-
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/oc7znmsJ_vw/0.jpg)](http://www.youtube.com/watch?v=oc7znmsJ_vw)
 
 This example shows the setup for a simple multi-objective optimization algorithm. This example uses the SCH test function optimization problem—[Schaffer function N.1 Test_functions_for_optimization](http://en.wikipedia.org/wiki/Test_functions_for_optimization). For a more complex example using Optimo see [BIM-based Parametric Building Energy Performance Multi- Objective Optimization](https://dl.dropboxusercontent.com/u/25537565/Papers/eCAADe/BIM-based%20Parametric%20Building.pdf). 
 
