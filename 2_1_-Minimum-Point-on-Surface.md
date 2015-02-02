@@ -1,3 +1,6 @@
+**Optimization Example-03-Point on Surface Video**
+<a href="https://www.youtube.com/watch?v=fnbLCO02aL4" target="_blank"><img src="https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/YouTube.png"/></a>
+
 This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find a point on a surface with the minimum Z value. The parametric variables are X and Y of the points.
 
 ![](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/Point%20on%20Surface/Optimo.gif)
