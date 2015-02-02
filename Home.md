@@ -1,3 +1,6 @@
+**Optimo Introduction Video**
+<a href="http://www.youtube.com/watch?v=oc7znmsJ_vw" target="_blank"><img src="https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/SCH/YouTube.png"/></a>
+
  * [Getting Started](https://github.com/BPOpt/Optimo/wiki/1_-Getting-Started)
    * [Setup Optimo](https://github.com/BPOpt/Optimo/wiki/1_1_-Setup-Optimo)
    * [How Does Optimo Work](https://github.com/BPOpt/Optimo/wiki/1_2_-How-Does-Optimo-Work)
