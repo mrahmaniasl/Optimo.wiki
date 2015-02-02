@@ -1,8 +1,4 @@
 **Optimization Example-03-BBox Video**
-[![IMAGE ALT TEXT HERE](https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/BBox/YouTube.png)](http://www.youtube.com/watch?v=fHHiwer2-vM)
-
-<a href="http://www.youtube.com/watch?v=fHHiwer2-vM" target="_blank">example</a>
-
 <a href="http://www.youtube.com/watch?v=fHHiwer2-vM" target="_blank"><img src="https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/BBox/YouTube.png"/></a>
 
 This example shows the process of setting up Optimo for single objective optimization. The objective of this example is to find the smallest bounding box for any arbitrary object. The parametric variables are the x, y, and z rotations of the object being bound. In the optimization process, the object will be rotated until the optimum rotation is reached- when the volume of the bounding box for that rotation of that object is as small as possible.
