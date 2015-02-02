@@ -1,5 +1,3 @@
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/oc7znmsJ_vw/0.jpg)](http://www.youtube.com/watch?v=oc7znmsJ_vw)
-
 **Optimization Example-02-SCH Video**
 <a href="http://www.youtube.com/watch?v=oc7znmsJ_vw" target="_blank"><img src="https://dl.dropboxusercontent.com/u/25537565/Github/Optimo/SCH/YouTube.png"/></a>
 
